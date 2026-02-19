@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "BloomYoga",
+    "slug": "bloom-yoga",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F9F4FF"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bloomyoga.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F9F4FF"
+      },
+      "package": "com.bloomyoga.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

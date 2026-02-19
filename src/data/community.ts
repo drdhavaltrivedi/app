@@ -1,0 +1,110 @@
+import { CommunityGroup, Expert } from '../types';
+
+export const communityGroups: CommunityGroup[] = [
+  {
+    id: 'cg1',
+    name: 'Trying to Conceive (TTC)',
+    description: 'A safe space to share your fertility journey, tips, and mutual support.',
+    memberCount: 1247,
+    journey: 'fertility',
+    emoji: '🌸',
+  },
+  {
+    id: 'cg2',
+    name: 'First Trimester Mamas',
+    description: 'Connect with others navigating the early weeks of pregnancy.',
+    memberCount: 634,
+    journey: 'prenatal',
+    emoji: '🌱',
+  },
+  {
+    id: 'cg3',
+    name: 'Second Trimester Glow',
+    description: 'Share your bump progress and enjoy the golden trimester together.',
+    memberCount: 891,
+    journey: 'prenatal',
+    emoji: '🌻',
+  },
+  {
+    id: 'cg4',
+    name: 'Third Trimester & Beyond',
+    description: 'Final stretch prep, birth stories, and ready-for-baby support.',
+    memberCount: 723,
+    journey: 'prenatal',
+    emoji: '🤰',
+  },
+  {
+    id: 'cg5',
+    name: 'New Moms Circle',
+    description: 'Postpartum recovery, newborn tips, and celebrating your journey.',
+    memberCount: 1089,
+    journey: 'postnatal',
+    emoji: '🤱',
+  },
+];
+
+export const experts: Expert[] = [
+  {
+    id: 'e1',
+    name: 'Sarah Mitchell',
+    specialty: 'Fertility & Reproductive Yoga',
+    rating: 4.9,
+    reviewCount: 312,
+    avatar: '👩‍⚕️',
+    availableSlots: ['Mon 2PM', 'Wed 11AM', 'Fri 3PM'],
+  },
+  {
+    id: 'e2',
+    name: 'Jessica Barnes',
+    specialty: 'Prenatal Yoga & Birth Prep',
+    rating: 4.8,
+    reviewCount: 278,
+    avatar: '👩‍🏫',
+    availableSlots: ['Tue 9AM', 'Thu 10AM', 'Sat 11AM'],
+  },
+  {
+    id: 'e3',
+    name: 'Emma Thornton',
+    specialty: 'Postnatal Recovery & Pelvic Floor',
+    rating: 4.9,
+    reviewCount: 195,
+    avatar: '🧘‍♀️',
+    availableSlots: ['Mon 10AM', 'Wed 2PM', 'Fri 9AM'],
+  },
+];
+
+export const communityPosts = [
+  {
+    id: 'p1',
+    author: 'Maya R.',
+    avatar: '👩',
+    group: 'TTC',
+    time: '2h ago',
+    content: 'Just completed my 21-day fertility flow challenge! Feeling so much more calm and connected. 🌸',
+    likes: 47,
+    comments: 12,
+    emoji: '🎉',
+  },
+  {
+    id: 'p2',
+    author: 'Priya S.',
+    avatar: '👩🏽',
+    group: 'Second Trimester',
+    time: '4h ago',
+    content: 'Week 20 scan was perfect! Baby is healthy and active. The prenatal yoga has made such a difference to my back pain.',
+    likes: 89,
+    comments: 23,
+    emoji: '💕',
+  },
+  {
+    id: 'p3',
+    author: 'Laura K.',
+    avatar: '👩🏼',
+    group: 'New Moms Circle',
+    time: '6h ago',
+    content: 'Did my first mom & baby yoga class today at 8 weeks postpartum. Both of us loved it!',
+    likes: 134,
+    comments: 31,
+    emoji: '🌟',
+  },
+];
